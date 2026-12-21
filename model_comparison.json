@@ -1,0 +1,131 @@
+{
+ "windowCycles": 30,
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "epochs": 30,
+ "datasets": {
+  "FD001": {
+   "gradientBoosting": {
+    "rmse": 14.67,
+    "rmseStd": 0.0,
+    "mae": 11.03,
+    "nasaScore": 359.7,
+    "runs": 1.0
+   },
+   "ridge": {
+    "rmse": 17.5,
+    "rmseStd": 0.0,
+    "mae": 13.84,
+    "nasaScore": 513.5,
+    "runs": 1.0
+   },
+   "network": {
+    "rmse": 15.38,
+    "rmseStd": 0.12,
+    "mae": 11.39,
+    "nasaScore": 389.4,
+    "runs": 3.0
+   },
+   "windowNetwork": {
+    "rmse": 15.03,
+    "rmseStd": 0.21,
+    "mae": 11.48,
+    "nasaScore": 360.4,
+    "runs": 3.0
+   }
+  },
+  "FD002": {
+   "gradientBoosting": {
+    "rmse": 25.71,
+    "rmseStd": 0.0,
+    "mae": 18.08,
+    "nasaScore": 5588.4,
+    "runs": 1.0
+   },
+   "ridge": {
+    "rmse": 28.12,
+    "rmseStd": 0.0,
+    "mae": 20.72,
+    "nasaScore": 8698.7,
+    "runs": 1.0
+   },
+   "network": {
+    "rmse": 25.71,
+    "rmseStd": 0.2,
+    "mae": 17.98,
+    "nasaScore": 6028.4,
+    "runs": 3.0
+   },
+   "windowNetwork": {
+    "rmse": 27.52,
+    "rmseStd": 0.72,
+    "mae": 18.29,
+    "nasaScore": 9286.8,
+    "runs": 3.0
+   }
+  },
+  "FD003": {
+   "gradientBoosting": {
+    "rmse": 18.49,
+    "rmseStd": 0.0,
+    "mae": 13.93,
+    "nasaScore": 793.3,
+    "runs": 1.0
+   },
+   "ridge": {
+    "rmse": 19.56,
+    "rmseStd": 0.0,
+    "mae": 16.42,
+    "nasaScore": 735.5,
+    "runs": 1.0
+   },
+   "network": {
+    "rmse": 18.12,
+    "rmseStd": 0.12,
+    "mae": 14.05,
+    "nasaScore": 852.6,
+    "runs": 3.0
+   },
+   "windowNetwork": {
+    "rmse": 15.49,
+    "rmseStd": 0.33,
+    "mae": 11.63,
+    "nasaScore": 442.6,
+    "runs": 3.0
+   }
+  },
+  "FD004": {
+   "gradientBoosting": {
+    "rmse": 27.89,
+    "rmseStd": 0.0,
+    "mae": 20.75,
+    "nasaScore": 5178.6,
+    "runs": 1.0
+   },
+   "ridge": {
+    "rmse": 30.12,
+    "rmseStd": 0.0,
+    "mae": 23.12,
+    "nasaScore": 6555.1,
+    "runs": 1.0
+   },
+   "network": {
+    "rmse": 27.34,
+    "rmseStd": 0.14,
+    "mae": 20.0,
+    "nasaScore": 5043.3,
+    "runs": 3.0
+   },
+   "windowNetwork": {
+    "rmse": 27.01,
+    "rmseStd": 0.1,
+    "mae": 19.49,
+    "nasaScore": 4978.5,
+    "runs": 3.0
+   }
+  }
+ }
+}

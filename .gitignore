@@ -1,0 +1,15 @@
+data/
+aeropulse.db
+aeropulse_data.json
+.venv/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+aeropulse_*.db
+aeropulse_data_*.json
+aeropulse_summary.json
+
+# Published copies of the generated JSON (GitHub Pages)
+!site/aeropulse_data_*.json
+!site/aeropulse_summary.json
+.env
